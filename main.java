@@ -18,6 +18,7 @@ public class main{
 
         System.out.println("Invoice ID: " + invoice.getInvoiceId());
         System.out.println("Date: " + invoice.getDate());
+        System.out.println("Branch: " + d.getBranch());
         System.out.println("Customer: " + cus.getName());
         System.out.println("Salesperson: " + sp.getName());
         System.out.println("Vehicle: " + v1.getName() + " " + v1.getModel());
@@ -27,4 +28,5 @@ public class main{
         System.out.println("Signed by: " + tr.getCustomerSignature());
         
     }
+
 }
